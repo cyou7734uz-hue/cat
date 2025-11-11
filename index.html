@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>T-Rex Runner (p5)</title>
+    <style>
+        :root{--bg:#f7f7f7;--fg:#222}
+        html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font-family:Segoe UI, Roboto, Arial, sans-serif}
+        .wrap{height:100%;display:flex;align-items:center;justify-content:center}
+        /* 讓畫布近似像素化 */
+        canvas{image-rendering:pixelated}
+        /* 小說明文字 */
+        .hint{position:fixed;top:12px;left:12px;color:#666;font-size:12px}
+    </style>
+</head>
+<body>
+    <div class="wrap"></div>
+    <div class="hint">Space / Up 跳躍 — Down 蹲下 — Click / Tap 跳</div>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.min.js"></script>
+    <script src="sketch.js"></script>
+</body>
+</html>
